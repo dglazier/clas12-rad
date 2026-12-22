@@ -37,10 +37,10 @@ void MinimalExample(const std::string& input_file = "my_clas12_data.hipo") {
     // =================================================================================
     // 2. PARTICLE CANDIDATE DEFINITIONS
     // =================================================================================
-    clas12_df.SetParticleRecPID(ScatEle(), 11);
-    clas12_df.SetParticleRecPID("pip", 211 );
-    clas12_df.SetParticleRecPID("pim",-211);
-    clas12_df.SetParticleRecPID("proton",2212 );
+    clas12_df.SetParticlePID(ScatEle(), 11);
+    clas12_df.SetParticlePID("pip", 211 );
+    clas12_df.SetParticlePID("pim",-211);
+    clas12_df.SetParticlePID("proton",2212 );
     
     // 2. Build the Combinatorial arrays
     clas12_df.MakeCombinations();
